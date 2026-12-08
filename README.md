@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="https://raw.githubusercontent.com/dortania/OpenCore-Install-Guide/master/docs/images/sonoma-icon.png" width="130" alt="macOS Sonoma Icon"/>
+  <img src="https://cdn.jim-nielsen.com/.netlify/images?url=/icongallery/macos/macos-sequoia-2024-10-08/1024.png" width="130" alt="macOS Sonoma Icon"/>
 
   # Dell Latitude 7400 Hackintosh
 
