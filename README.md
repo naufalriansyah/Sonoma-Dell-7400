@@ -1,16 +1,14 @@
 <div align="center">
 
-![macOS Sonoma](https://img.shields.io/badge/macOS-Sonoma_14.8.2-000000?style=for-the-badge&logo=apple&logoColor=white)
-![OpenCore](https://img.shields.io/badge/OpenCore-1.0.7-blue?style=for-the-badge&logo=opentable&logoColor=white)
-![Model](https://img.shields.io/badge/Dell-Latitude_7400-0076D6?style=for-the-badge&logo=dell&logoColor=white)
+  <img src="https://raw.githubusercontent.com/dortania/OpenCore-Install-Guide/master/docs/images/sonoma-icon.png" width="130" alt="macOS Sonoma Icon"/>
 
-<br />
+  # Dell Latitude 7400 Hackintosh
 
-<img src="https://cdn.jim-nielsen.com/macos/512/macos-sonoma-2023-09-26.png?rf=1024" width="140" alt="macOS Sonoma Logo"/>
+  ![macOS Sonoma](https://img.shields.io/static/v1?label=macOS&message=Sonoma%2014.8.2&color=007AFF&logo=apple&logoColor=white)
+  ![OpenCore Version](https://img.shields.io/badge/OpenCore-1.0.7-informational.svg?logo=apple)
+  ![Status](https://img.shields.io/badge/Status-Stable-success)
 
-# Dell Latitude 7400 Hackintosh
-
-OpenCore EFI configuration for **Dell Latitude 7400** running **macOS Sonoma (14.8.2)**.
+  OpenCore EFI configuration for **Dell Latitude 7400** running **macOS Sonoma (14.8.2)**.
 
 </div>
 
@@ -59,16 +57,19 @@ Make sure your BIOS is updated and configured properly before booting installer:
 * **Supported SMBIOS**: `MacBookPro15,2` (Quad-Core 15W)
 
 ### 📌 Generating your own SMBIOS
-> **Important:** Do NOT use the Serial Numbers from this repository directly. Generate your own values before logging into iCloud.
 
-- [Dortania Platform Info Guide](https://dortania.github.io/OpenCore-Install-Guide/config.plist/haswell.html#platforminfo)
-- [GenSMBIOS Tool](https://github.com/corpnewt/GenSMBIOS)
+> [!IMPORTANT]
+> Do **NOT** use the Serial Numbers from this repository directly. Generate your own values before logging into iCloud.
+
+* [Dortania Platform Info Guide](https://dortania.github.io/OpenCore-Install-Guide/config.plist/haswell.html#platforminfo)
+* [GenSMBIOS Tool](https://github.com/corpnewt/GenSMBIOS)
 
 ---
 
 ## 🚦 System Status & Compatibility
 
 ### ✅ Functional
+
 * **Graphics**: Full QE/CI Hardware Acceleration (Intel UHD 620)
 * **Power Management**: CPU Power Management optimized (VoltageShift undervolt CPU offset & cache `-100mV`, PL1: 20W, PL2: 25W)
 * **Power Features**: Restart, Sleep, Shutdown, and Hibernate (`hibernatemode 3`, default `pmset`, auto-hibernate on battery < 50%)
@@ -80,10 +81,12 @@ Make sure your BIOS is updated and configured properly before booting installer:
 * **Camera**: Built-in Web Camera
 
 ### ❌ Non-Functional
+
 * DRM content in Safari (Apple limitation on iGPU-only setups)
 * Find My Device
 
 ### ⚠️ Untested
+
 * AirDrop (Intel AC 9560 limits)
 * Thunderbolt Features
 * Screen Mirroring / AirPlay Receiver
@@ -119,24 +122,26 @@ Make sure your BIOS is updated and configured properly before booting installer:
 
 ## 🖼️ Screenshots
 
-<div align="center">
+<p align="center">
+  <img src="https://raw.githubusercontent.com/naufalriansyah/Sonoma-Dell-7400/main/Resource/Screenshot%202025-11-18%20at%2014.10.16.png" width="48%" />
+  <img src="https://raw.githubusercontent.com/naufalriansyah/Sonoma-Dell-7400/main/Resource/Screenshot%202025-11-18%20at%2014.17.57.png" width="48%" />
+</p>
 
-<img src="https://raw.githubusercontent.com/naufalriansyah/Sonoma-Dell-7400/main/Resource/Screenshot%202025-11-18%20at%2014.10.16.png" width="48%" /> <img src="https://raw.githubusercontent.com/naufalriansyah/Sonoma-Dell-7400/main/Resource/Screenshot%202025-11-18%20at%2014.17.57.png" width="48%" />
+<p align="center">
+  <img src="https://raw.githubusercontent.com/naufalriansyah/Sonoma-Dell-7400/main/Resource/Screenshot%202025-11-18%20at%2022.31.47.png" width="100%" />
+</p>
 
-<br/><br/>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/naufalriansyah/Sonoma-Dell-7400/main/Resource/Screenshot%202025-11-18%20at%2022.31.53.png" width="100%" />
+</p>
 
-<img src="https://raw.githubusercontent.com/naufalriansyah/Sonoma-Dell-7400/main/Resource/Screenshot%202025-11-18%20at%2022.31.47.png" width="98%" />
+<p align="center">
+  <img src="https://raw.githubusercontent.com/naufalriansyah/Sonoma-Dell-7400/main/Resource/Screenshot%202025-11-18%20at%2022.32.58.png" width="100%" />
+</p>
 
-<br/><br/>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/naufalriansyah/Sonoma-Dell-7400/main/Resource/Screenshot%202025-11-18%20at%2022.33.19.png" width="100%" />
+</p>
+```
 
-<img src="https://raw.githubusercontent.com/naufalriansyah/Sonoma-Dell-7400/main/Resource/Screenshot%202025-11-18%20at%2022.31.53.png" width="98%" />
-
-<br/><br/>
-
-<img src="https://raw.githubusercontent.com/naufalriansyah/Sonoma-Dell-7400/main/Resource/Screenshot%202025-11-18%20at%2022.32.58.png" width="98%" />
-
-<br/><br/>
-
-<img src="https://raw.githubusercontent.com/naufalriansyah/Sonoma-Dell-7400/main/Resource/Screenshot%202025-11-18%20at%2022.33.19.png" width="98%" />
-
-</div>
+Logo macOS Sonoma yang digunakan sekarang diambil langsung dari repositori resmi Dortania (`sonoma-icon.png`), jadi dipastikan link tidak akan rusak lagi.
