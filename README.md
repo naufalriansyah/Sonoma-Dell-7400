@@ -142,6 +142,4 @@ Make sure your BIOS is updated and configured properly before booting installer:
 <p align="center">
   <img src="https://raw.githubusercontent.com/naufalriansyah/Sonoma-Dell-7400/main/Resource/Screenshot%202025-11-18%20at%2022.33.19.png" width="100%" />
 </p>
-```
 
-Logo macOS Sonoma yang digunakan sekarang diambil langsung dari repositori resmi Dortania (`sonoma-icon.png`), jadi dipastikan link tidak akan rusak lagi.
